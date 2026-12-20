@@ -218,8 +218,8 @@ export type ExperienceEntry = {
 export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
   {
     company: "Digital Adventure",
-    role: "AI Automation Engineer",
-    period: "09/2023 – Present",
+    role: "AI Automation Engineer & Web Developer",
+    period: "03/2024 – Present",
     brand: "#0a0a0a",
     description: (
       <div className="mt-3 flex flex-col gap-2 text-[14px] text-foreground/80 leading-snug">
@@ -230,22 +230,7 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
       </div>
     ),
   },
-  {
-    company: "Digital Adventure",
-    role: "Web Developer",
-    period: "03/2024 – Present",
-    brand: "#0a0a0a",
-    description: (
-      <div className="mt-3 flex flex-col gap-2 text-[14px] text-foreground/80 leading-snug">
-        <ul className="list-disc pl-4 space-y-1">
-          <li>Developed and maintained production web applications using <strong>React.js, Next.js, TypeScript, JavaScript</strong>, and <strong>REST APIs</strong>.</li>
-          <li>Built frontend functionality using React Hooks, Redux Toolkit, form validation, and asynchronous operations.</li>
-          <li>Integrated REST APIs, third-party services, webhooks, authentication systems, and external APIs.</li>
-          <li>Diagnosed and resolved production issues involving React rendering, responsive behavior, and cross-browser compatibility.</li>
-        </ul>
-      </div>
-    ),
-  },
+
   {
     company: "Freelance",
     role: "Front-End Developer",
