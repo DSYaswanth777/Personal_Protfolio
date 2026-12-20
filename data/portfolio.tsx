@@ -226,6 +226,10 @@ export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
         <ul className="list-disc pl-4 space-y-1">
           <li>Led the design and deployment of AI-driven conversational agents, voice agents, and workflow automations.</li>
           <li>Specialized in n8n, Zapier, UChat, WhatsApp API, and CRM integrations to automate sales, customer support, and business operations.</li>
+       <li>Developed and maintained production web applications using <strong>React.js, Next.js, TypeScript, JavaScript</strong>, and <strong>REST APIs</strong>.</li>
+<li>Built frontend functionality using React Hooks, Redux Toolkit, form validation, and asynchronous operations.</li>
+<li>Integrated REST APIs, third-party services, webhooks, authentication systems, and external APIs.</li>
+<li>Diagnosed and resolved production issues involving React rendering, responsive behavior, and cross-browser compatibility.</li>
         </ul>
       </div>
     ),
