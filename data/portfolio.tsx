@@ -218,7 +218,7 @@ export type ExperienceEntry = {
 export const EXPERIENCE_ENTRIES: ExperienceEntry[] = [
   {
     company: "Digital Adventure",
-    role: "AI Automation Engineer & Web Developer",
+    role: "AI Automation  & Web Developer",
     period: "03/2024 – Present",
     brand: "#0a0a0a",
     description: (
